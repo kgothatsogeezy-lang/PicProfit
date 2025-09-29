@@ -1,0 +1,9 @@
+PicProfit/
+├── frontend/
+│   └── ... (React TypeScript app)
+├── backend/
+│   └── ... (Express JavaScript app)
+├── shared/
+│   └── types.ts (TypeScript shared types)
+├── package.json (monorepo scripts)
+└── README.md
